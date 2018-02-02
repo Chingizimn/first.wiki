@@ -41,8 +41,9 @@ class str :public QObject
     Q_OBJECT
 };
 
+
+
 #endif // MAINWINDOW_H
-//---------------------------------------------------------
 #include "mainwindow.h"
 #include <QApplication>
 
@@ -61,7 +62,9 @@ int main(int argc, char *argv[])
 
     return a.exec();
 }
-//------------------------------------------------------------------------------------
+
+
+
 #include "mainwindow.h"
 #include "ui_mainwindow.h"
 #include <QMessageBox>
